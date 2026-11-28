@@ -161,8 +161,8 @@ it is not part of any published add-on image or add-on data.
 - **Rewind** © Bernardo Giordano —
   [GPL-3.0](https://github.com/BernardoGiordano/rewind/blob/master/LICENSE).
   Source: https://github.com/BernardoGiordano/rewind (this image embeds an
-  unmodified copy of the official `bernardogiordano/rewind` Docker image,
-  at the digest pinned in the add-on's `Dockerfile`).
+  unmodified copy of the official bernardogiordano/rewind Docker image,
+  at the release tag pinned in the add-on's Dockerfile).
 
 ## Packaging files disclosure
 
