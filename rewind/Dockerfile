@@ -3,18 +3,14 @@
 # HAOS add-on wrapping the pre-compiled upstream Rewind image.
 #
 # Upstream: https://github.com/BernardoGiordano/rewind (GPL-3.0)
-# Base image: bernardogiordano/rewind on Docker Hub — node:22-alpine with the
-# built app in /app/dist. The author publishes only a multi-arch `:latest`
-# tag (no versioned tags), so the image is pinned by digest for
-# reproducibility, Renovate tracking, and rollback.
+# Base image: bernardogiordano/rewind on Docker Hub: node:22-alpine with the
+# built app in /app/dist. Since upstream 1.1.0 (Nov 2026) the author
+# publishes bare semver tags alongside `latest`, so the image is pinned by
+# release tag, the same convention as Maloja and Feishin.
 #
-# Update flow: Renovate opens a PR with the new digest whenever :latest is
-# republished. Merge → CI bumps the packaging suffix and republishes.
-# Rollback: revert the digest to the previous value and rebuild.
-#
-# Before the very first build, verify the digest is still current:
-#   docker buildx imagetools inspect bernardogiordano/rewind:latest
-# (the value below was current on 2026-10-15)
+# To move to a new Rewind release: bump REWIND_VERSION, update config.json's
+# "version" upstream part, push. CI bumps the packaging suffix and publishes.
+# Rollback: revert REWIND_VERSION to the previous tag and rebuild.
 ###############################################################################
 
 ARG REWIND_VERSION=1.1.0
