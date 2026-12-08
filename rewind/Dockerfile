@@ -13,7 +13,7 @@
 # Rollback: revert REWIND_VERSION to the previous tag and rebuild.
 ###############################################################################
 
-ARG REWIND_VERSION=1.1.0
+ARG REWIND_VERSION=1.3.1
 ARG RELEASE_NOTES_URL=https://github.com/BernardoGiordano/rewind/releases/tag/
 FROM bernardogiordano/rewind:${REWIND_VERSION}
 
