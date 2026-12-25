@@ -1,6 +1,6 @@
 {
   "name": "Rewind",
-  "version": "2.0.0-0",
+  "version": "2.1.0-0",
   "slug": "rewind",
   "description": "Spotify Wrapped-style listening stats for Navidrome — reads the live Navidrome database directly",
   "arch": [
